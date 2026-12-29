@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">JAR Shell</string>
+    <string name="noti_vault_service_label">JAR NotiVault</string>
+    <string name="noti_vault_channel_name">JAR NotiVault Batch Summary</string>
+    <string name="noti_vault_channel_desc">Delivers queued container notifications when exiting JAR Shell.</string>
+    <string name="vpn_service_label">JAR Data-Kill Sinkhole</string>
+    <string name="vpn_channel_name">JAR Data-Kill Status</string>
+    <string name="vpn_channel_desc">Shows when the offline local sinkhole VPN is active.</string>
+    <string name="overlay_channel_name">JAR Focus Overlay</string>
+    <string name="overlay_channel_desc">Keeps the optional floating JAR control pill active over apps.</string>
+    <string name="biometric_exit_title">Exit JAR Shell</string>
+    <string name="biometric_exit_subtitle">Authenticate to return to system home</string>
+    <string name="biometric_exit_desc">Confirm identity before leaving the active container and flushing NotiVault.</string>
+    <string name="biometric_exit_cancel">Stay in Shell</string>
+    <string name="nav_shell">Shell</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_scope">Scope</string>
+</resources>

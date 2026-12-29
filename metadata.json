@@ -1,0 +1,6 @@
+{
+  "name": "JAR Shell",
+  "description": "Offline container shell launcher with local display profiles, notification vault, sinkhole VPN toggle, biometric exit gate, and scoped package manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
